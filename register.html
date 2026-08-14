@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/javascript.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Open a live account with supersonakesellers.com — register in minutes and claim your 50% bonus on your first deposit. Trade Forex, Stocks, Indices, Crypto, and Commodities." />
+    <title>Open a Live Account — supersonakesellers.com</title>
+  </head>
+  <body>
+    <div id="navbar"></div>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero" style="padding:7rem 0 3rem">
+      <div class="glow-orb blue" style="top:-120px;left:-100px"></div>
+      <div class="glow-orb gold" style="bottom:-140px;right:-80px"></div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="text-center fade-up" style="max-width:760px;margin:0 auto">
+          <div class="eyebrow" style="justify-content:center"><span class="pulse-dot"></span> Get Started</div>
+          <h1>Open a <span class="text-gradient-gold">Live Account</span></h1>
+          <p class="lead mx-auto" style="max-width:560px">
+            Join thousands of traders on a multi-regulated platform. Register in minutes and start trading global markets.
+          </p>
+          <div class="d-flex flex-wrap gap-2 justify-content-center mt-3">
+            <span class="badge-custom gold" style="font-size:.95rem;padding:.5rem 1.1rem">
+              <i class="bi bi-gift"></i> Get your 50% Bonus
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REGISTER ===== -->
+    <section class="section" style="padding-top:2rem">
+      <div class="glow-orb blue" style="top:10%;left:-160px;opacity:.4"></div>
+      <div class="glow-orb gold" style="bottom:5%;right:-140px;opacity:.4"></div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="row g-4 g-lg-5 align-items-start">
+
+          <!-- ===== Left: Registration Form ===== -->
+          <div class="col-lg-7 fade-up">
+            <div class="card-custom">
+              <h2 style="font-size:1.6rem;margin-bottom:.4rem">Create Your Account</h2>
+              <p style="font-size:.9rem;color:var(--text-dim);margin-bottom:1.8rem">
+                Fill in your details below to open your live trading account.
+              </p>
+
+              <form data-demo-form novalidate>
+                <!-- First / Last Name -->
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label-custom" for="firstName">First Name</label>
+                    <input type="text" id="firstName" class="form-control-custom" placeholder="John" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label-custom" for="lastName">Last Name</label>
+                    <input type="text" id="lastName" class="form-control-custom" placeholder="Doe" required />
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="mt-3">
+                  <label class="form-label-custom" for="email">Email Address</label>
+                  <input type="email" id="email" class="form-control-custom" placeholder="you@example.com" required />
+                </div>
+
+                <!-- Phone -->
+                <div class="mt-3">
+                  <label class="form-label-custom" for="phone">Phone Number</label>
+                  <input type="tel" id="phone" class="form-control-custom" placeholder="+1 555 000 0000" required />
+                </div>
+
+                <!-- Country -->
+                <div class="mt-3">
+                  <label class="form-label-custom" for="country">Country of Residence</label>
+                  <select id="country" class="form-control-custom" required>
+                    <option value="" selected disabled>Select your country</option>
+                    <option value="US">United States</option>
+                    <option value="UK">United Kingdom</option>
+                    <option value="DE">Germany</option>
+                    <option value="FR">France</option>
+                    <option value="AE">United Arab Emirates</option>
+                    <option value="ZA">South Africa</option>
+                    <option value="IN">India</option>
+                    <option value="AU">Australia</option>
+                    <option value="OTHER">Other</option>
+                  </select>
+                </div>
+
+                <!-- Password -->
+                <div class="row g-3 mt-0">
+                  <div class="col-md-6">
+                    <label class="form-label-custom" for="password">Password</label>
+                    <div style="position:relative">
+                      <input type="password" id="password" class="form-control-custom" placeholder="••••••••" required style="padding-right:3rem" />
+                      <button type="button" class="pw-toggle" aria-label="Show password" style="position:absolute;top:50%;right:.6rem;transform:translateY(-50%);background:none;border:none;color:var(--text-dim);cursor:pointer;padding:.4rem;font-size:1.1rem;line-height:1">
+                        <i class="bi bi-eye"></i>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label-custom" for="confirmPassword">Confirm Password</label>
+                    <div style="position:relative">
+                      <input type="password" id="confirmPassword" class="form-control-custom" placeholder="••••••••" required style="padding-right:3rem" />
+                      <button type="button" class="pw-toggle" aria-label="Show password" style="position:absolute;top:50%;right:.6rem;transform:translateY(-50%);background:none;border:none;color:var(--text-dim);cursor:pointer;padding:.4rem;font-size:1.1rem;line-height:1">
+                        <i class="bi bi-eye"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Promo code (expandable) -->
+                <div class="mt-3">
+                  <a href="#" role="button" id="promoToggle" style="font-size:.85rem;color:var(--blue-400);text-decoration:none;display:inline-flex;align-items:center;gap:.4rem">
+                    <i class="bi bi-ticket-perforated"></i> Do you have a Promo Code? Click here
+                  </a>
+                  <div id="promoWrap" style="display:none;margin-top:.6rem">
+                    <label class="form-label-custom" for="promoCode">Promo Code</label>
+                    <input type="text" id="promoCode" class="form-control-custom" placeholder="Enter your promo code" />
+                  </div>
+                </div>
+
+                <!-- Consent checkboxes -->
+                <div class="mt-4 d-flex flex-column gap-3">
+                  <div class="form-check-custom">
+                    <input type="checkbox" id="consent1" required />
+                    <label for="consent1">I acknowledge that I have read and accepted the <a href="/about" style="color:var(--gold-400);text-decoration:none">Client Agreements</a>.</label>
+                  </div>
+                  <div class="form-check-custom">
+                    <input type="checkbox" id="consent2" required />
+                    <label for="consent2">I consent to supersonakesellers.com contacting me.</label>
+                  </div>
+                  <div class="form-check-custom">
+                    <input type="checkbox" id="consent3" required />
+                    <label for="consent3">I am not on the Do Not Call Register (DNCR).</label>
+                  </div>
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="btn btn-gold btn-lg w-100 mt-4" style="justify-content:center">
+                  <i class="bi bi-person-plus"></i> Create Account
+                </button>
+
+                <!-- Success alert (hidden, shown by main.js on submit) -->
+                <div class="form-alert" style="display:none;margin-top:1rem;padding:.9rem 1.1rem;border-radius:10px;background:rgba(39,174,96,0.12);border:1px solid rgba(39,174,96,0.4);color:var(--green);font-size:.9rem;font-weight:500;align-items:center;gap:.5rem">
+                  <i class="bi bi-check-circle-fill"></i> Account created successfully!
+                </div>
+
+                <!-- Sign in link -->
+                <p class="text-center mt-3" style="font-size:.9rem;color:var(--text-dim);margin-bottom:0">
+                  You already have an account? <a href="/login" style="color:var(--blue-400);text-decoration:none;font-weight:600">Sign In</a>
+                </p>
+              </form>
+            </div>
+          </div>
+
+          <!-- ===== Right: Promotional Panel ===== -->
+          <div class="col-lg-5 fade-up">
+            <div class="auth-panel">
+              <div class="text-center mb-4">
+                <span class="badge-custom gold" style="font-size:.8rem"><i class="bi bi-stars"></i> Why supersonakesellers.com</span>
+                <h3 style="font-size:1.4rem;margin-top:1rem;margin-bottom:.4rem">Trade with a Broker You Can Trust</h3>
+                <p style="font-size:.85rem;color:var(--text-dim);margin-bottom:0">Everything you need to start trading with confidence.</p>
+              </div>
+
+              <div class="d-flex flex-column gap-3">
+
+                <!-- Promo Card 1 -->
+                <div class="card-custom" style="padding:1.25rem;display:flex;align-items:flex-start;gap:1rem">
+                  <div class="card-icon blue" style="margin:0;flex-shrink:0;width:48px;height:48px;font-size:1.3rem">
+                    <i class="bi bi-graph-up-arrow"></i>
+                  </div>
+                  <div>
+                    <h4 style="font-size:1rem;margin-bottom:.3rem">Invest in Real Shares</h4>
+                    <p style="font-size:.82rem;color:var(--text-dim);margin-bottom:0">DMA stock market access — assets you truly own.</p>
+                  </div>
+                </div>
+
+                <!-- Promo Card 2 -->
+                <div class="card-custom" style="padding:1.25rem;display:flex;align-items:flex-start;gap:1rem">
+                  <div class="card-icon gold" style="margin:0;flex-shrink:0;width:48px;height:48px;font-size:1.3rem">
+                    <i class="bi bi-gift"></i>
+                  </div>
+                  <div>
+                    <h4 style="font-size:1rem;margin-bottom:.3rem">Start Trading With Extra Capital</h4>
+                    <p style="font-size:.82rem;color:var(--text-dim);margin-bottom:0">50% Bonus on your first deposit to boost your trading.</p>
+                  </div>
+                </div>
+
+                <!-- Promo Card 3 -->
+                <div class="card-custom" style="padding:1.25rem;display:flex;align-items:flex-start;gap:1rem">
+                  <div class="card-icon gold" style="margin:0;flex-shrink:0;width:48px;height:48px;font-size:1.3rem">
+                    <i class="bi bi-coin"></i>
+                  </div>
+                  <div>
+                    <h4 style="font-size:1rem;margin-bottom:.3rem">Trade Gold Like a Pro</h4>
+                    <p style="font-size:.82rem;color:var(--text-dim);margin-bottom:0">Access gold markets with tight spreads.</p>
+                  </div>
+                </div>
+
+                <!-- Promo Card 4 -->
+                <div class="card-custom" style="padding:1.25rem;display:flex;align-items:flex-start;gap:1rem">
+                  <div class="card-icon green" style="margin:0;flex-shrink:0;width:48px;height:48px;font-size:1.3rem">
+                    <i class="bi bi-shield-check"></i>
+                  </div>
+                  <div>
+                    <h4 style="font-size:1rem;margin-bottom:.3rem">Trade With Protection</h4>
+                    <p style="font-size:.82rem;color:var(--text-dim);margin-bottom:0">Negative balance protection on all accounts.</p>
+                  </div>
+                </div>
+
+                <!-- Promo Card 5 -->
+                <div class="card-custom" style="padding:1.25rem;display:flex;align-items:flex-start;gap:1rem">
+                  <div class="card-icon blue" style="margin:0;flex-shrink:0;width:48px;height:48px;font-size:1.3rem">
+                    <i class="bi bi-award"></i>
+                  </div>
+                  <div>
+                    <h4 style="font-size:1rem;margin-bottom:.3rem">Trade With a Multi-Regulated Broker</h4>
+                    <p style="font-size:.82rem;color:var(--text-dim);margin-bottom:0">FSC & FSCA supervision for your peace of mind.</p>
+                  </div>
+                </div>
+
+              </div>
+
+              <div class="text-center mt-4 pt-3" style="border-top:1px solid var(--border)">
+                <p style="font-size:.78rem;color:var(--text-dim);margin-bottom:0">
+                  <i class="bi bi-lock-fill" style="color:var(--green)"></i>
+                  Your data is protected with bank-grade encryption.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div id="footer"></div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

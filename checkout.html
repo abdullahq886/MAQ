@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout — supersonake sellers</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#0a1628" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a href="#main" class="sr-only">Skip to main content</a>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="/" class="logo">
+          <span class="logo-mark">S</span>
+          supersonake sellers
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="/how-it-works.html">How it works</a>
+          <a href="/categories.html">Categories</a>
+          <a href="/built-for.html">Built for</a>
+          <a href="/why-supersonake-sellers.html">Why supersonake sellers</a>
+        </nav>
+        <div class="header-actions">
+          <a href="/checkout.html" class="cart-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            Cart <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="checkout-main">
+      <h1 class="h-display">Checkout</h1>
+
+      <!-- ============ Sign-in gate ============ -->
+      <section class="checkout-gate" id="checkout-gate">
+        <div class="card">
+          <span class="gate-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="10" width="16" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" />
+            </svg>
+          </span>
+
+          <h2 class="h-display">Sign in to check out</h2>
+          <p>
+            We send your receipt, tracking, and any refund updates to a verified email address — so an order can never be placed against an inbox you do not control. Your cart is saved.
+          </p>
+
+          <div class="gate-buttons">
+            <a href="/account.html" class="btn-primary btn-full" id="gate-signin">Sign in</a>
+            <a href="/account.html?mode=register" class="btn-outline btn-full" id="gate-register">Create an account</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Checkout proper ============ -->
+      <div class="checkout-body" id="checkout-body" style="display:none">
+        <div class="checkout-left">
+          <form id="checkout-form" novalidate>
+            <!-- Buyer bar -->
+            <div class="buyer-bar">
+              <div>
+                <p class="buyer-bar-label">Ordering as</p>
+                <p class="buyer-bar-name" id="buyer-name">Guest buyer</p>
+                <p class="buyer-bar-email" id="buyer-email">guest@forgevault.example</p>
+              </div>
+              <button type="button" class="signout-btn" id="signout-btn">Not you?</button>
+            </div>
+
+            <!-- Shipping address -->
+            <div>
+              <div class="form-section-title">Shipping address</div>
+
+              <div class="form-grid">
+                <div class="form-col-span-2">
+                  <label for="line1" class="field-label">Street address <span class="req">*</span></label>
+                  <input type="text" id="line1" name="line1" required autocomplete="address-line1" maxlength="200" placeholder="Street and number" class="field-input" />
+                  <p class="field-error" data-error-for="line1"></p>
+                </div>
+
+                <div class="form-col-span-2">
+                  <label for="line2" class="field-label">Apartment, suite, etc.</label>
+                  <input type="text" id="line2" name="line2" autocomplete="address-line2" maxlength="200" placeholder="Optional" class="field-input" />
+                  <p class="field-error" data-error-for="line2"></p>
+                </div>
+
+                <div>
+                  <label for="city" class="field-label">City <span class="req">*</span></label>
+                  <input type="text" id="city" name="city" required autocomplete="address-level2" maxlength="120" class="field-input" />
+                  <p class="field-error" data-error-for="city"></p>
+                </div>
+
+                <div>
+                  <label for="postalCode" class="field-label">Postal code <span class="req">*</span></label>
+                  <input type="text" id="postalCode" name="postalCode" required autocomplete="postal-code" maxlength="32" class="field-input" />
+                  <p class="field-error" data-error-for="postalCode"></p>
+                </div>
+
+                <div>
+                  <label for="country" class="field-label">Country <span class="req">*</span></label>
+                  <select id="country" name="country" required autocomplete="country-name" class="field-input">
+                    <option value="Netherlands">Netherlands</option>
+                    <option value="Germany">Germany</option>
+                    <option value="Belgium">Belgium</option>
+                    <option value="France">France</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="Kenya">Kenya</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <p class="field-error" data-error-for="country"></p>
+                </div>
+
+                <div>
+                  <label for="phone" class="field-label">Phone</label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="40" placeholder="Optional — for the courier" class="field-input" />
+                  <p class="field-error" data-error-for="phone"></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Payment -->
+            <div>
+              <div class="form-section-title">Payment</div>
+              <div id="payment-methods" style="margin-top:1rem; display:grid; gap:0.75rem">
+                <label class="payment-option" style="display:flex; align-items:center; gap:0.75rem; border-radius:16px; border:1px solid var(--c-line); background:var(--c-panel); padding:1rem 1.25rem; cursor:pointer; transition:border-color 0.15s">
+                  <input type="radio" name="payment" value="card" checked style="accent-color: var(--c-accent)" />
+                  <div>
+                    <p style="font-size:0.875rem; font-weight:600; color:var(--c-ink)">Credit / Debit Card</p>
+                    <p style="font-size:0.75rem; color:var(--c-muted)">Redirected to our payment provider</p>
+                  </div>
+                </label>
+                <label class="payment-option" style="display:flex; align-items:center; gap:0.75rem; border-radius:16px; border:1px solid var(--c-line); background:var(--c-panel); padding:1rem 1.25rem; cursor:pointer; transition:border-color 0.15s">
+                  <input type="radio" name="payment" value="bank" style="accent-color: var(--c-accent)" />
+                  <div>
+                    <p style="font-size:0.875rem; font-weight:600; color:var(--c-ink)">Bank Transfer</p>
+                    <p style="font-size:0.75rem; color:var(--c-muted)">For orders over $500</p>
+                  </div>
+                </label>
+              </div>
+              <div class="payment-note">
+                <span class="note-icon"></span>
+                You will be taken to our payment provider to complete the payment securely. Card details never touch our servers.
+              </div>
+            </div>
+
+            <div class="submit-row">
+              <button type="submit" class="btn-primary btn-submit">Place order</button>
+            </div>
+            <p id="checkout-status" role="status" aria-live="polite" class="sr-only"></p>
+          </form>
+        </div>
+
+        <!-- Order summary -->
+        <aside aria-labelledby="summary-heading">
+          <div class="card checkout-summary">
+            <h2 id="summary-heading" class="h-display" style="font-size:1.1rem">Order summary</h2>
+            <div id="checkout-totals" style="margin-top:1.25rem">
+              <div class="summary-row">
+                <span class="label">Subtotal (0 items)</span>
+                <span class="value">$0.00</span>
+              </div>
+              <div class="summary-row">
+                <span class="label">Shipping</span>
+                <span class="value">$0.00</span>
+              </div>
+              <div class="summary-row">
+                <span class="label">Buyer protection fee</span>
+                <span class="value">$0.00</span>
+              </div>
+              <div class="summary-divider"></div>
+              <div class="summary-total">
+                <span class="label">Total</span>
+                <span class="value">$0.00</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="/" class="logo">
+              <span class="logo-mark">S</span>
+              supersonake sellers
+            </a>
+            <p>The trust layer between you and every auto-parts supplier on earth. Verification, protected payments, and a fitment guarantee on every order.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Marketplace</h4>
+            <a href="/categories.html">Browse parts</a>
+            <a href="/categories.html">Categories</a>
+            <a href="/how-it-works.html">How it works</a>
+            <a href="/built-for.html">Built for</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="/why-supersonake-sellers.html">Why supersonake sellers</a>
+            <a href="/how-it-works.html">The Network</a>
+            <a href="#">About</a>
+            <a href="#">Careers</a>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="#">Buyer protection</a>
+            <a href="#">Quality guarantee</a>
+            <a href="#">Help center</a>
+            <a href="/checkout.html">Checkout</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 supersonake sellers. All rights reserved.</span>
+          <span>Verification · Protected payments · Fitment guarantee</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/checkout.js"></script>
+  </body>
+</html>

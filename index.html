@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>supersonake sellers — Global Parts Marketplace</title>
+    <meta
+      name="description"
+      content="supersonake sellers is the trust layer between you and every auto-parts supplier on earth — verification, protected payments, logistics and a fitment guarantee on every order."
+    />
+    <meta name="theme-color" content="#0a1628" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+  <body>
+    <a href="#main" class="sr-only">Skip to main content</a>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="/" class="logo">
+          <span class="logo-mark">S</span>
+          supersonake sellers
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="/how-it-works.html">How it works</a>
+          <a href="/categories.html">Categories</a>
+          <a href="/built-for.html">Built for</a>
+          <a href="/why-supersonake-sellers.html">Why supersonake sellers</a>
+        </nav>
+        <div class="header-actions">
+          <a href="/checkout.html" class="cart-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            Cart <span class="cart-count">0</span>
+          </a>
+          <!-- auth state injected by header.js -->
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ==================== 1. HERO ==================== -->
+      <section class="hero">
+        <div class="hero-bg">
+          <div class="hero-slide" style="background-image: url('https://images.pexels.com/photos/4116294/pexels-photo-4116294.jpeg?auto=compress&cs=tinysrgb&h=650&w=940')"></div>
+          <div class="hero-slide" style="background-image: url('https://images.pexels.com/photos/8985664/pexels-photo-8985664.jpeg?auto=compress&cs=tinysrgb&h=650&w=940')"></div>
+          <div class="hero-slide" style="background-image: url('https://images.pexels.com/photos/4489758/pexels-photo-4489758.jpeg?auto=compress&cs=tinysrgb&h=650&w=940')"></div>
+          <div class="hero-slide" style="background-image: url('https://images.pexels.com/photos/8478259/pexels-photo-8478259.jpeg?auto=compress&cs=tinysrgb&h=650&w=940')"></div>
+
+          <div class="hero-glow hero-glow-1"></div>
+          <div class="hero-glow hero-glow-2"></div>
+
+          <div class="hero-gradient-right"></div>
+          <div class="hero-gradient-bottom"></div>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="hero-badge">
+              <span class="hero-badge-dot"></span>
+              supersonake sellers · Global Parts Marketplace
+            </span>
+
+            <h1>
+              Any part.<br />
+              Anywhere on earth.<br />
+              <span class="accent">Delivered with certainty.</span>
+            </h1>
+
+            <p class="hero-sub">
+              Independent seller verification, real-time global sourcing, and protected payments — for the buyers who can't afford downtime.
+            </p>
+
+            <form class="hero-search" onsubmit="return false">
+              <input type="search" name="q" placeholder="Search by VIN, make, model or part number…" aria-label="Search parts" />
+              <button type="submit" class="btn-primary">Search</button>
+            </form>
+
+            <div class="hero-cta-row">
+              <a href="/categories.html" class="btn-outline">Browse Parts</a>
+            </div>
+          </div>
+
+          <!-- Floating buyer-request cards -->
+          <div class="hero-cards-col">
+            <div class="hero-cards-glow"></div>
+            <div class="hero-scroll-up" id="hero-cards-container">
+              <!-- Cards injected by JS -->
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-marquee-section">
+          <div class="hero-marquee">
+            <span>TRUSTED BY DEALERS AND GARAGES IN 40+ COUNTRIES ◆ TRUSTED BY DEALERS AND GARAGES IN 40+ COUNTRIES ◆ TRUSTED BY DEALERS AND GARAGES IN 40+ COUNTRIES ◆</span>
+            <span aria-hidden="true">TRUSTED BY DEALERS AND GARAGES IN 40+ COUNTRIES ◆ TRUSTED BY DEALERS AND GARAGES IN 40+ COUNTRIES ◆ TRUSTED BY DEALERS AND GARAGES IN 40+ COUNTRIES ◆</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 2. SUPPLIER LOGO ROW ==================== -->
+      <section class="container-page" aria-label="Featured suppliers" style="padding-top:2.5rem; padding-bottom:2.5rem">
+        <div class="supplier-row">
+          <span>TORQUE MOTORS</span>
+          <span>APEX AUTO GROUP</span>
+          <span>GULF MOTOR PARTS</span>
+          <span>NIPPON DIRECT</span>
+          <span>EUROSPARE</span>
+          <span>RUSTBELT IMPORTS</span>
+        </div>
+      </section>
+
+      <!-- ==================== 3. THE NETWORK / TRUST LAYER ==================== -->
+      <section class="container-page section" id="network" aria-labelledby="network-heading" style="padding-bottom: 4rem">
+        <p class="section-eyebrow reveal">The Network</p>
+        <div class="trust-grid" style="margin-top:1rem">
+          <div class="reveal">
+            <h2 id="network-heading" class="section-title text-balance">
+              One trust layer between you and every supplier on earth.
+            </h2>
+            <p style="margin-top:1.25rem; line-height:1.6; color: var(--c-warm)">
+              You need a part. Thousands of suppliers have it. supersonake sellers is the load-bearing layer in between — verification, protected payments, logistics and guarantees — so a cross-border purchase feels as safe as buying from the shop next door.
+            </p>
+          </div>
+
+          <div class="trust-cards reveal">
+            <div class="trust-card">
+              <p class="trust-card-label">YOU</p>
+              <p class="trust-card-title">The buyer</p>
+              <p class="trust-card-desc">Owners, garages, dealers and resellers who need the right part, fast.</p>
+            </div>
+
+            <div class="trust-card">
+              <p class="trust-card-label">THE WORLD</p>
+              <p class="trust-card-title">Global supplier network</p>
+              <p class="trust-card-desc">12,000+ vetted suppliers across 40 countries and every major part category.</p>
+            </div>
+
+            <div class="trust-card-accent">
+              <p class="trust-card-label">SUPERSONAKE SELLERS</p>
+              <p class="trust-card-title">The trust layer</p>
+              <div class="trust-tags">
+                <span class="trust-tag">Verification</span>
+                <span class="trust-tag">Protected payments</span>
+                <span class="trust-tag">Logistics</span>
+                <span class="trust-tag">Guarantee</span>
+              </div>
+            </div>
+
+            <p class="trust-note">▲ Every transaction above rests on the trust layer below.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 4. STATS BAR ==================== -->
+      <section class="stats-bar" aria-label="supersonake sellers in numbers">
+        <div class="container-page stats-grid">
+          <div class="reveal">
+            <p class="stat-num">40+</p>
+            <p class="stat-label">Countries served</p>
+          </div>
+          <div class="reveal">
+            <p class="stat-num">12,000+</p>
+            <p class="stat-label">Verified suppliers</p>
+          </div>
+          <div class="reveal">
+            <p class="stat-num">2.3M</p>
+            <p class="stat-label">Parts listed</p>
+          </div>
+          <div class="reveal">
+            <p class="stat-num">4.6 days</p>
+            <p class="stat-label">Avg. delivery time</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 5. THE PROBLEM ==================== -->
+      <section class="container-page section" aria-labelledby="problem-heading">
+        <p class="section-eyebrow reveal">The Problem</p>
+        <h2 id="problem-heading" class="section-title text-balance reveal" style="max-width: 42rem">
+          Sourcing parts across borders is broken.
+        </h2>
+
+        <div class="problem-grid">
+          <div class="problem-card reveal">
+            <span class="problem-icon"><span class="shape shape-circle"></span></span>
+            <h3>You wait weeks for the wrong part.</h3>
+            <p>Endless calls, unverified listings and mismatched fitment turn a simple repair into downtime.</p>
+          </div>
+          <div class="problem-card reveal">
+            <span class="problem-icon"><span class="shape"></span></span>
+            <h3>Counterfeits poison the market.</h3>
+            <p>Without independent verification, fake and salvage parts slip in — and fail when it matters.</p>
+          </div>
+          <div class="problem-card reveal">
+            <span class="problem-icon"><span class="shape shape-diamond"></span></span>
+            <h3>Paying overseas is risky.</h3>
+            <p>Sending money to a stranger abroad, with no protection if the part never ships.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 6. SOLUTIONS ==================== -->
+      <section class="container-page section" id="solutions" aria-labelledby="solutions-heading" style="padding-top:0">
+        <p class="section-eyebrow reveal">Solutions</p>
+        <h2 id="solutions-heading" class="section-title text-balance reveal" style="max-width: 36rem">
+          One marketplace. Four guarantees.
+        </h2>
+
+        <div class="solutions-grid reveal">
+          <div class="solution-cell">
+            <span class="solution-num">01</span>
+            <div>
+              <h3>Global Sourcing Network</h3>
+              <p>Tap 12,000+ vetted suppliers across 40 countries, matched instantly to your exact part number.</p>
+            </div>
+          </div>
+          <div class="solution-cell">
+            <span class="solution-num">02</span>
+            <div>
+              <h3>Verified Sellers Only</h3>
+              <p>Every seller clears ID, inventory and quality audits before listing a single part.</p>
+            </div>
+          </div>
+          <div class="solution-cell">
+            <span class="solution-num">03</span>
+            <div>
+              <h3>Protected Payments</h3>
+              <p>Your money is held safely and released to the seller only once your part has shipped.</p>
+            </div>
+          </div>
+          <div class="solution-cell">
+            <span class="solution-num">04</span>
+            <div>
+              <h3>Fitment-Guaranteed Search</h3>
+              <p>Search by VIN, make, model or OEM number and get matches guaranteed to fit — or your money back.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 7. SHOP BY CATEGORY ==================== -->
+      <section class="container-page section" id="categories" aria-labelledby="categories-heading" style="padding-top:0">
+        <div class="cat-header">
+          <h2 id="categories-heading" class="section-title reveal">Shop by category.</h2>
+          <a href="/categories.html" class="link-all reveal">View all categories <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="cat-grid" id="categories-grid">
+          <!-- Category cards injected by JS -->
+        </div>
+      </section>
+
+      <!-- ==================== 8. BUILT FOR ==================== -->
+      <section class="container-page section" id="builtfor" aria-labelledby="builtfor-heading" style="padding-top:0">
+        <p class="section-eyebrow reveal">Built For</p>
+        <h2 id="builtfor-heading" class="section-title text-balance reveal" style="max-width: 36rem">
+          Four kinds of buyer. One standard.
+        </h2>
+
+        <div class="builtfor-grid">
+          <div class="builtfor-item reveal">
+            <h3>Car owners</h3>
+            <p>Get the exact part for your car, guaranteed to fit, without the guesswork.</p>
+          </div>
+          <div class="builtfor-item reveal">
+            <h3>Mechanics &amp; garages</h3>
+            <p>Keep bays moving with fast, verified sourcing and predictable delivery windows.</p>
+          </div>
+          <div class="builtfor-item reveal">
+            <h3>Dealerships</h3>
+            <p>Source OEM and rare parts at scale, with audit-ready records on every order.</p>
+          </div>
+          <div class="builtfor-item reveal">
+            <h3>Resellers</h3>
+            <p>Buy verified inventory in volume and re-sell with total confidence.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 9. WHY SUPERSONAKE SELLERS ==================== -->
+      <section class="why-section" id="why" aria-label="Why supersonake sellers">
+        <div class="container-page">
+          <div class="why-text reveal">
+            <span class="eyebrow">Why supersonake sellers</span>
+            <p class="text-balance">
+              We don't sell the parts. We verify them, protect the payment, and stand behind every delivery — so when something goes wrong, you're never the one left holding the risk.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 10. TRUST ICONS ==================== -->
+      <section class="container-page section" aria-label="Trust guarantees">
+        <div class="trust-icons-grid">
+          <div class="trust-icon-box reveal">
+            <span class="icon-wrap"><span class="icon-shape shape-circle" style="border: 2px solid var(--c-accent); background: transparent;"></span></span>
+            <h3>Buyer Protection</h3>
+            <p>Full refund if a part never ships or arrives misdescribed.</p>
+          </div>
+          <div class="trust-icon-box reveal">
+            <span class="icon-wrap"><span class="icon-shape"></span></span>
+            <h3>Secure Payments</h3>
+            <p>Funds released to sellers only after your part is on its way.</p>
+          </div>
+          <div class="trust-icon-box reveal">
+            <span class="icon-wrap"><span class="icon-shape shape-circle"></span></span>
+            <h3>Verified Sellers</h3>
+            <p>Audited identity, inventory and quality on every listing.</p>
+          </div>
+          <div class="trust-icon-box reveal">
+            <span class="icon-wrap"><span class="icon-shape shape-diamond"></span></span>
+            <h3>Quality Guarantee</h3>
+            <p>Fitment and condition guaranteed, or we make it right.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 11. TESTIMONIAL ==================== -->
+      <section class="container-page section" aria-label="Customer testimonial" style="padding-top: 3.5rem; padding-bottom: 4rem">
+        <div class="testimonial reveal">
+          <blockquote class="text-balance">
+            "We used to lose two weeks waiting on a single transmission part. On supersonake sellers we had three verified quotes within the hour — and the part landed in five days."
+          </blockquote>
+          <div class="testimonial-author">
+            <span class="author-avatar"></span>
+            <div class="author-info">
+              <p class="author-name">Marcus Webb</p>
+              <p class="author-role">Fleet Manager, Webb Logistics</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 12. FINAL CTA ==================== -->
+      <section class="final-cta">
+        <div class="final-cta-glow"></div>
+        <div class="container-page final-cta-content">
+          <h2 class="text-balance">Stop waiting on parts.</h2>
+          <p>Tell us what you need. We'll return verified, ready-to-ship matches from around the world.</p>
+          <div class="final-cta-btns">
+            <a href="/categories.html" class="btn-primary">Browse Parts →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="/" class="logo">
+              <span class="logo-mark">S</span>
+              supersonake sellers
+            </a>
+            <p>The trust layer between you and every auto-parts supplier on earth. Verification, protected payments, and a fitment guarantee on every order.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Marketplace</h4>
+            <a href="/categories.html">Browse parts</a>
+            <a href="/categories.html">Categories</a>
+            <a href="/how-it-works.html">How it works</a>
+            <a href="/built-for.html">Built for</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="/why-supersonake-sellers.html">Why supersonake sellers</a>
+            <a href="/how-it-works.html">The Network</a>
+            <a href="#">About</a>
+            <a href="#">Careers</a>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="#">Buyer protection</a>
+            <a href="#">Quality guarantee</a>
+            <a href="#">Help center</a>
+            <a href="/checkout.html">Checkout</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 supersonake sellers. All rights reserved.</span>
+          <span>Verification · Protected payments · Fitment guarantee</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

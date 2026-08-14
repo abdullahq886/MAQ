@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard — supersonake sellers</title>
+    <meta name="description" content="supersonake sellers admin dashboard — user management, statistics, and platform oversight." />
+    <meta name="theme-color" content="#0a1628" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <a href="#main" class="sr-only">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="/" class="logo">
+          <span class="logo-mark">S</span>
+          supersonake sellers <span style="font-size:0.7rem; color:var(--c-accent); margin-left:0.4rem">ADMIN</span>
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="/categories.html">Categories</a>
+          <a href="/how-it-works.html">How it works</a>
+        </nav>
+        <div class="header-actions">
+          <button class="btn-outline" id="admin-logout">Sign out</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="admin-main">
+      <!-- Loading -->
+      <div class="dashboard-loading" id="admin-loading">
+        <div class="loading-spinner"></div>
+        <p>Loading admin dashboard…</p>
+      </div>
+
+      <!-- Content -->
+      <div id="admin-content" style="display:none">
+        <div class="dashboard-welcome">
+          <div>
+            <h1 class="h-display">Admin Dashboard</h1>
+            <p class="dashboard-subtitle" id="admin-welcome"></p>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="admin-stats-grid" id="admin-stats-grid">
+          <!-- Stats injected by JS -->
+        </div>
+
+        <!-- User management -->
+        <div class="admin-section">
+          <div class="admin-section-header">
+            <h2 class="h-display panel-title">User Management</h2>
+          </div>
+
+          <!-- Search & filter -->
+          <div class="admin-toolbar">
+            <input type="search" id="user-search" placeholder="Search by name or email…" class="field-input admin-search-input" />
+            <select id="user-status-filter" class="field-input admin-filter-select">
+              <option value="">All statuses</option>
+              <option value="active">Active</option>
+              <option value="inactive">Inactive</option>
+            </select>
+          </div>
+
+          <!-- Users table -->
+          <div class="admin-table-wrap">
+            <table class="admin-table" id="users-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Role</th>
+                  <th>Status</th>
+                  <th>Joined</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="users-tbody">
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pagination -->
+          <div class="admin-pagination" id="admin-pagination">
+          </div>
+        </div>
+
+        <!-- Recent registrations -->
+        <div class="admin-section">
+          <h2 class="h-display panel-title">Recent Registrations</h2>
+          <div class="admin-recent-grid" id="admin-recent-grid">
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- User edit modal -->
+    <div class="modal-overlay" id="edit-modal" style="display:none">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="h-display">Edit User</h3>
+          <button class="modal-close" id="edit-modal-close">&times;</button>
+        </div>
+        <form id="edit-user-form" novalidate>
+          <input type="hidden" id="edit-user-id" />
+          <div class="auth-field">
+            <label class="field-label">Name</label>
+            <input type="text" id="edit-user-name" class="field-input" readonly />
+          </div>
+          <div class="auth-field">
+            <label class="field-label">Email</label>
+            <input type="email" id="edit-user-email" class="field-input" readonly />
+          </div>
+          <div class="auth-field">
+            <label class="field-label">Role</label>
+            <select id="edit-user-role" class="field-input">
+              <option value="user">User</option>
+              <option value="admin">Admin</option>
+            </select>
+          </div>
+          <div class="auth-field">
+            <label class="field-label">Status</label>
+            <select id="edit-user-status" class="field-input">
+              <option value="active">Active</option>
+              <option value="inactive">Inactive</option>
+            </select>
+          </div>
+          <p class="auth-error" id="edit-user-error"></p>
+          <div class="modal-actions">
+            <button type="button" class="btn-outline" id="edit-modal-cancel">Cancel</button>
+            <button type="submit" class="btn-primary" id="edit-user-save">
+              <span class="btn-text">Save</span>
+              <span class="btn-loading" style="display:none">Saving…</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Delete confirm modal -->
+    <div class="modal-overlay" id="delete-modal" style="display:none">
+      <div class="modal-content modal-sm">
+        <div class="modal-header">
+          <h3 class="h-display">Delete User</h3>
+          <button class="modal-close" id="delete-modal-close">&times;</button>
+        </div>
+        <p class="modal-body-text" id="delete-confirm-text"></p>
+        <p class="auth-error" id="delete-user-error"></p>
+        <div class="modal-actions">
+          <button type="button" class="btn-outline" id="delete-modal-cancel">Cancel</button>
+          <button type="button" class="btn-primary btn-danger" id="delete-user-confirm">
+            <span class="btn-text">Delete</span>
+            <span class="btn-loading" style="display:none">Deleting…</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/admin.js"></script>
+  </body>
+</html>

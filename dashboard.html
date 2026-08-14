@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard — supersonake sellers</title>
+    <meta name="description" content="Your supersonake sellers dashboard — profile, orders, and account settings." />
+    <meta name="theme-color" content="#0a1628" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <a href="#main" class="sr-only">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="/" class="logo">
+          <span class="logo-mark">S</span>
+          supersonake sellers
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="/how-it-works.html">How it works</a>
+          <a href="/categories.html">Categories</a>
+          <a href="/built-for.html">Built for</a>
+          <a href="/why-supersonake-sellers.html">Why supersonake sellers</a>
+        </nav>
+        <div class="header-actions">
+          <a href="/checkout.html" class="cart-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            Cart <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="dashboard-main">
+      <!-- Loading state -->
+      <div class="dashboard-loading" id="dashboard-loading">
+        <div class="loading-spinner"></div>
+        <p>Loading your dashboard…</p>
+      </div>
+
+      <!-- Dashboard content (hidden until loaded) -->
+      <div id="dashboard-content" style="display:none">
+        <!-- Welcome bar -->
+        <div class="dashboard-welcome">
+          <div>
+            <h1 class="h-display" id="welcome-title">Dashboard</h1>
+            <p class="dashboard-subtitle" id="welcome-email"></p>
+          </div>
+          <button class="btn-outline" id="logout-btn">Sign out</button>
+        </div>
+
+        <!-- Tabs -->
+        <div class="dashboard-tabs">
+          <button class="dashboard-tab active" data-tab="orders">My Orders</button>
+          <button class="dashboard-tab" data-tab="profile">Profile</button>
+        </div>
+
+        <!-- Orders tab -->
+        <div class="dashboard-panel active" id="panel-orders">
+          <h2 class="h-display panel-title">Order History</h2>
+          <div id="orders-list" class="orders-list">
+            <p class="empty-state">Loading orders…</p>
+          </div>
+        </div>
+
+        <!-- Profile tab -->
+        <div class="dashboard-panel" id="panel-profile" style="display:none">
+          <h2 class="h-display panel-title">Profile Settings</h2>
+          <form id="profile-form" class="profile-form" novalidate>
+            <div class="auth-field">
+              <label for="profile-name" class="field-label">Full name</label>
+              <input type="text" id="profile-name" name="name" class="field-input" />
+              <p class="field-error" data-error-for="name"></p>
+            </div>
+            <div class="auth-field">
+              <label for="profile-email" class="field-label">Email (read-only)</label>
+              <input type="email" id="profile-email" name="email" class="field-input" readonly />
+            </div>
+            <div class="auth-field">
+              <label class="field-label">Role</label>
+              <input type="text" id="profile-role" class="field-input" readonly />
+            </div>
+            <p class="auth-error" id="profile-error"></p>
+            <p class="auth-success" id="profile-success"></p>
+            <button type="submit" class="btn-primary" id="profile-submit">
+              <span class="btn-text">Save changes</span>
+              <span class="btn-loading" style="display:none">Saving…</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="/" class="logo"><span class="logo-mark">S</span> supersonake sellers</a>
+            <p>The trust layer between you and every auto-parts supplier on earth.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Marketplace</h4>
+            <a href="/categories.html">Browse parts</a>
+            <a href="/categories.html">Categories</a>
+            <a href="/how-it-works.html">How it works</a>
+            <a href="/built-for.html">Built for</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="/why-supersonake-sellers.html">Why supersonake sellers</a>
+            <a href="#">About</a>
+            <a href="#">Careers</a>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="#">Buyer protection</a>
+            <a href="#">Quality guarantee</a>
+            <a href="#">Help center</a>
+            <a href="/checkout.html">Checkout</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 supersonake sellers. All rights reserved.</span>
+          <span>Verification · Protected payments · Fitment guarantee</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/dashboard.js"></script>
+  </body>
+</html>

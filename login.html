@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/javascript.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sign in to your supersonakesellers.com account — access your trading dashboard, manage your positions, and pick up right where you left off." />
+    <title>Login — supersonakesellers.com</title>
+  </head>
+  <body>
+    <div id="navbar"></div>
+
+    <!-- ===== PAGE HERO (shorter) ===== -->
+    <section class="page-hero" style="padding:6rem 0 2.5rem">
+      <div class="glow-orb blue" style="top:-100px;left:-80px;opacity:.55"></div>
+      <div class="glow-orb gold" style="bottom:-120px;right:-60px;opacity:.5"></div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="text-center fade-up" style="max-width:760px;margin:0 auto">
+          <div class="eyebrow" style="justify-content:center"><span class="pulse-dot"></span> Welcome Back</div>
+          <h1>Sign In to <span class="text-gradient-gold">Your Account</span></h1>
+          <p class="lead mx-auto" style="max-width:560px">Access your trading dashboard and manage your positions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AUTH SECTION ===== -->
+    <section class="section" style="padding-top:1rem">
+      <div class="glow-orb gold" style="top:20%;left:-160px;opacity:.4"></div>
+      <div class="glow-orb blue" style="bottom:10%;right:-160px;opacity:.4"></div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="row g-4 g-lg-5 align-items-stretch justify-content-center">
+
+          <!-- ===== LOGIN FORM ===== -->
+          <div class="col-lg-6 col-xl-5 fade-up">
+            <div class="card-custom" style="padding:2.5rem">
+              <h3 style="font-size:1.4rem;margin-bottom:.4rem">Sign In</h3>
+              <p style="font-size:.9rem;color:var(--text-dim);margin-bottom:1.8rem">Enter your credentials to continue trading.</p>
+
+              <div class="form-alert" style="display:none;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.45);color:#7CE3A6;border-radius:10px;padding:.8rem 1rem;font-size:.88rem;margin-bottom:1.4rem">
+                <i class="bi bi-check-circle-fill"></i> Login successful! Redirecting...
+              </div>
+
+              <form data-demo-form novalidate>
+                <!-- Email -->
+                <div class="mb-3">
+                  <label for="loginEmail" class="form-label-custom">Email Address</label>
+                  <div class="input-group" style="position:relative">
+                    <i class="bi bi-envelope" style="position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--text-dim);font-size:1rem;z-index:2;pointer-events:none"></i>
+                    <input type="email" class="form-control-custom" id="loginEmail" name="email" placeholder="you@example.com" style="padding-left:2.8rem" autocomplete="email" required />
+                  </div>
+                </div>
+
+                <!-- Password -->
+                <div class="mb-3">
+                  <label for="loginPassword" class="form-label-custom">Password</label>
+                  <div class="input-group" style="position:relative">
+                    <i class="bi bi-lock" style="position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--text-dim);font-size:1rem;z-index:2;pointer-events:none"></i>
+                    <input type="password" class="form-control-custom" id="loginPassword" name="password" placeholder="Enter your password" style="padding-left:2.8rem;padding-right:2.8rem" autocomplete="current-password" required />
+                    <button type="button" class="pw-toggle" aria-label="Show password" style="position:absolute;right:.4rem;top:50%;transform:translateY(-50%);background:transparent;border:none;color:var(--text-dim);padding:.4rem .5rem;cursor:pointer;z-index:2">
+                      <i class="bi bi-eye"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Remember + Forgot -->
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <label class="form-check-custom mb-0">
+                    <input type="checkbox" name="remember" />
+                    <span>Remember me</span>
+                  </label>
+                  <a href="#forgot" style="font-size:.85rem;color:var(--blue-400);font-weight:500;text-decoration:none">Forgot password?</a>
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="btn btn-gold btn-lg w-100"><i class="bi bi-box-arrow-in-right"></i> Sign In</button>
+
+                <!-- Register link -->
+                <p class="text-center mt-4 mb-0" style="font-size:.9rem;color:var(--text-dim)">
+                  Don't have an account? <a href="/register" style="color:var(--gold-400);font-weight:600;text-decoration:none">Register</a>
+                </p>
+              </form>
+            </div>
+          </div>
+
+          <!-- ===== PROMOTIONAL PANEL ===== -->
+          <div class="col-lg-6 col-xl-5 fade-up">
+            <div class="auth-panel position-relative overflow-hidden">
+              <div class="glow-orb gold" style="top:-80px;right:-80px;opacity:.4;width:260px;height:260px"></div>
+              <div class="position-relative" style="z-index:1">
+                <span class="badge-custom gold" style="margin-bottom:1.2rem"><i class="bi bi-gift"></i> Limited Time</span>
+                <h2 style="font-size:1.8rem;margin-bottom:.6rem">Get your <span class="text-gradient-gold">50% Bonus</span></h2>
+                <p style="font-size:1rem;color:var(--text-muted);margin-bottom:1.8rem">Start Trading With Extra Capital — boost your first deposit and unlock more markets.</p>
+
+                <div style="font-size:4.5rem;color:var(--gold-400);margin:.4rem 0 1.8rem;line-height:1">
+                  <i class="bi bi-cash-coin"></i>
+                </div>
+
+                <ul style="list-style:none;padding:0;margin:0 0 2rem 0">
+                  <li class="d-flex align-items-start gap-3" style="margin-bottom:1rem">
+                    <i class="bi bi-piggy-bank" style="color:var(--gold-400);font-size:1.15rem;margin-top:.1rem"></i>
+                    <div><span style="font-weight:600;color:#fff;display:block;font-size:.95rem">50% bonus on first deposit</span><span style="font-size:.82rem;color:var(--text-dim)">Extra capital from day one</span></div>
+                  </li>
+                  <li class="d-flex align-items-start gap-3" style="margin-bottom:1rem">
+                    <i class="bi bi-globe2" style="color:var(--blue-400);font-size:1.15rem;margin-top:.1rem"></i>
+                    <div><span style="font-weight:600;color:#fff;display:block;font-size:.95rem">Trade 50+ global markets</span><span style="font-size:.82rem;color:var(--text-dim)">Forex, stocks, indices, crypto & more</span></div>
+                  </li>
+                  <li class="d-flex align-items-start gap-3" style="margin-bottom:1rem">
+                    <i class="bi bi-bar-chart-line" style="color:var(--gold-400);font-size:1.15rem;margin-top:.1rem"></i>
+                    <div><span style="font-weight:600;color:#fff;display:block;font-size:.95rem">Up to 1:500 leverage</span><span style="font-size:.82rem;color:var(--text-dim)">Maximize your trading power</span></div>
+                  </li>
+                  <li class="d-flex align-items-start gap-3" style="margin-bottom:1rem">
+                    <i class="bi bi-lightning-charge" style="color:var(--blue-400);font-size:1.15rem;margin-top:.1rem"></i>
+                    <div><span style="font-weight:600;color:#fff;display:block;font-size:.95rem">Lightning-fast execution</span><span style="font-size:.82rem;color:var(--text-dim)">Millisecond order processing</span></div>
+                  </li>
+                </ul>
+
+                <a href="/register" class="btn btn-blue btn-lg w-100"><i class="bi bi-person-plus"></i> Open Account</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div id="footer"></div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
